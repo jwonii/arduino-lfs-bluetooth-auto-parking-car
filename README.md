@@ -15,7 +15,7 @@ GIF는 3배속입니다. / GIFs are played at 3x speed.
 
 ### 개요
 
-2024년 2학기 팀 프로젝트(Team 28)로 만든 아두이노 자율주행 RC카입니다.
+2024년 2학기 「창의공학설계」 수업의 팀 프로젝트(Team 28)로 만든 아두이노 자율주행 RC카입니다.
 검은 선을 따라 주행하고(LFS), 블루투스로 모드를 전환하며, 주차 구역 8칸을 초음파 센서로 탐지한 뒤 비어 있는 칸에 스스로 주차합니다.
 
 > **코드에 대하여**
@@ -66,7 +66,7 @@ GIF는 3배속입니다. / GIFs are played at 3x speed.
 
 ### 팀
 
-Team 28 (2024년 2학기). 소프트웨어(이 저장소의 코드)는 남재원이 작성했습니다.
+Team 28 (창의공학설계, 2024년 2학기). 소프트웨어(이 저장소의 코드)는 남재원이 작성했습니다.
 
 ---
 
@@ -74,7 +74,7 @@ Team 28 (2024년 2학기). 소프트웨어(이 저장소의 코드)는 남재원
 
 ### Overview
 
-An Arduino self-driving RC car built as a team project (Team 28) in the 2024 fall semester.
+An Arduino self-driving RC car built as a team project (Team 28) for the course 창의공학설계 (Creative Engineering Design) in the 2024 fall semester.
 It follows a black line (LFS), switches modes over Bluetooth, scans eight parking slots with ultrasonic sensors, and then parks itself in an empty slot.
 
 > **About the code**
@@ -125,4 +125,4 @@ These are documented rather than fixed, to keep the code as originally written.
 
 ### Team
 
-Team 28 (2024 fall semester). The software (the code in this repository) was written by Jay Won Nam.
+Team 28 (창의공학설계 / Creative Engineering Design, 2024 fall semester). The software (the code in this repository) was written by Jay Won Nam.
